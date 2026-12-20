@@ -1,8 +1,8 @@
 cask "dispatcher" do
-  version "0.1.2"
-  sha256 "00b2cc077ea5777ffeebfb66ebc42eda476c1bc8456ea0793ace9cd415e2b5a7"
+  version "0.1.3"
+  sha256 "462a6457ca05ed070d9785334b2a7df9d6f3f4b8b64cabbb6327d8e418263176"
 
-  url "https://github.com/keanuharrell/dispatcher/releases/download/v#{version}/Dispatcher-#{version}-universal.dmg"
+  url "https://github.com/windlass-rs/dispatcher/releases/download/v#{version}/Dispatcher-#{version}-universal.dmg"
   name "Dispatcher"
   desc "AI-native, local-first HTTP workbench with a browser bridge"
   homepage "https://dispatche.rs/"
@@ -12,7 +12,7 @@ cask "dispatcher" do
     strategy :github_latest
   end
 
-  # The CLI-only formula keanuharrell/tap/dispatch also installs bin/dispatch;
+  # The CLI-only formula windlass-rs/tap/dispatch also installs bin/dispatch;
   # Homebrew 7 casks can only declare conflicts with other casks, so brew
   # reports the clash when linking instead.
 
