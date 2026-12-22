@@ -1,6 +1,6 @@
 cask "dispatcher" do
-  version "0.1.3"
-  sha256 "462a6457ca05ed070d9785334b2a7df9d6f3f4b8b64cabbb6327d8e418263176"
+  version "0.1.4"
+  sha256 "547b2cbb9b18a4d70ba166e3af3e07ed7058c183c2b7c88f1b7276b34b9cfb83"
 
   url "https://github.com/windlass-rs/dispatcher/releases/download/v#{version}/Dispatcher-#{version}-universal.dmg"
   name "Dispatcher"
